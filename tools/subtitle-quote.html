@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chinese Subtitle Cost Calculator — Jeff Shine</title>
+<meta name="description" content="Estimate the cost of hand-checked Chinese subtitles for your video by length and language option.">
+<style>body{font-family:Georgia,serif;background:#f7f3ea;color:#14201c;max-width:760px;margin:0 auto;padding:32px 22px;line-height:1.6}h1{font-weight:normal}label{display:block;margin:18px 0 6px}input,select{width:100%;padding:12px;font-size:16px;border:1px solid #e3dcc9;border-radius:10px;background:#fffdf7}.out{background:#fffdf7;border:1px solid #e3dcc9;border-radius:16px;padding:22px;margin-top:24px}.out b{color:#0e5c4d;font-size:28px}a.btn{display:inline-block;margin-top:16px;background:#0e5c4d;color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px}</style></head>
+<body><p><a href="/">← Jeff Shine</a></p><h1>Chinese subtitle cost calculator</h1>
+<p>AI makes the first draft only — every line is then corrected and timed by hand. Estimate your package below; final price is confirmed on Fiverr before you pay.</p>
+<label>Video length (minutes)</label><input id="min" type="number" min="1" max="120" value="5">
+<label>Subtitle option</label><select id="opt"><option value="zh">Chinese subtitles only</option><option value="bi">Bilingual English–Chinese</option></select>
+<div class="out"><div>Estimated package</div><b id="price">$25</b><div id="detail"></div>
+<a class="btn" href="https://www.fiverr.com/jeff_shine/add-accurate-english-and-chinese-subtitles-to-your-video-e23e" target="_blank" rel="noopener">Order on Fiverr</a></div>
+<p style="color:#5c6a64;font-size:14px">Reference packages: Basic $5 up to 2 min · Standard $25 up to 10 min bilingual · Premium $45 up to 20 min bilingual with glossary. Longer videos: message me on Fiverr for a custom quote. Only content you own or are licensed to use.</p>
+<script>function calc(){var m=+document.getElementById('min').value||1,o=document.getElementById('opt').value,p,d;if(m<=2&&o=='zh'){p='$5';d='Basic package, up to 2 minutes, 2-day delivery.'}else if(m<=10){p='$25';d='Standard package, up to 10 minutes bilingual, 2-day delivery.'}else if(m<=20){p='$45';d='Premium package, up to 20 minutes bilingual with glossary, 2-day delivery.'}else{p='Custom quote';d='Over 20 minutes — message me on Fiverr with your video length.'}document.getElementById('price').textContent=p;document.getElementById('detail').textContent=d}document.getElementById('min').oninput=calc;document.getElementById('opt').onchange=calc;calc()</script>
+</body></html>
